@@ -1,1 +1,1 @@
-Every-human-is-good-grader.
+nayarit-config-server

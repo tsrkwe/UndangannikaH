@@ -1,1 +1,1 @@
-my-arch-installer
+0avMYNQ

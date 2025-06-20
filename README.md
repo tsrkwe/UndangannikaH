@@ -1,1 +1,1 @@
-f30h
+my-arch-installer

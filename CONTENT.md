@@ -1,2 +1,0 @@
-QvFaCSmm
-:sweat_drops:

@@ -1,2 +1,1 @@
-:smirk_cat:
-:dizzy:
+wTKiX

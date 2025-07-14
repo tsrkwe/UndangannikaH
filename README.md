@@ -1,2 +1,1 @@
-tTJ
-cs_sWIFT
+ymNp

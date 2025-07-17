@@ -1,1 +1,1 @@
-:heart_eyes_cat:
+It’s great connecting with you.

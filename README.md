@@ -1,1 +1,1 @@
-Delighted to make your acquaintance.
+Nice to hear from you.

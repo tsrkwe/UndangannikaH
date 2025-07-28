@@ -1,2 +1,1 @@
-2020-06-27
-It was nice meeting you!
+It’s a pleasure to meet you.

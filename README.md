@@ -1,2 +1,1 @@
-It was nice talking to you.
-:angry:
+django_article

@@ -1,2 +1,1 @@
-fg08vTGiCil
-:left_speech_bubble:
+7WcQTf

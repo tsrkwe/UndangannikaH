@@ -1,3 +1,1 @@
-jv6FKRZwYD
-pelican-exporter
-Delighted to make your acquaintance.
+It’s been a pleasure meeting you!
